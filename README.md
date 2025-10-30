@@ -39,8 +39,8 @@ When Vision LLMs (GPT-4V, Claude, Gemini) analyze images, they're black boxes. Y
 ### Quick Start
 ```bash
 # 1. Clone the repo
-git clone https://github.com/rashiedomar/vision-agent-debugger.git
-cd vision-agent-debugger
+git clone https://github.com/rashiedomar/vision-agent-debugger-clean.git
+cd vision-agent-debugger-clean
 
 # 2. Setup backend
 cd backend
@@ -50,23 +50,27 @@ pip install -r requirements.txt
 
 # Add your API keys to backend/.env
 
-# 3. Setup frontend (coming soon)
+# 3. Setup frontend
 cd ../frontend
 npm install
 
 # 4. Run backend
 cd backend
 python main.py
+
+# 5. Run frontend (in new terminal)
+cd frontend
+npm run dev
 ```
 
-Visit `http://localhost:8000` to see API docs
+Visit `http://localhost:5173` for frontend and `http://localhost:8000/docs` for API docs
 
 ## 🎮 Usage
 
 1. Upload an image
-2. Enter your analysis task (e.g., "Count all red cars")
-3. Click "Debug Agent"
-4. Explore the visual attention maps and reasoning steps
+2. Enter a prompt describing what to focus on (e.g., "red cars", "human faces")
+3. Click "🔥 Generate Heatmap"
+4. Explore the visual attention maps showing where the AI focused
 
 ## 📄 License
 
